@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MNL SHOP</title>
+    <link rel="stylesheet" href="business.css">
+</head>
+<body>
+
+<header class="banner">
+    <div class="banner-text">
+        <h1>MNL Keychain and Crochet</h1>
+        <p>Cheap • Fast • Fun</p>
+    </div>
+</header>
+
+<main>
+    <section class="products">
+
+        <div class="product">
+            <h3>Customize Keychain</h3>
+            <img src="218e5fac-0118-46c8-a31c-b3308f88afda.jfif"; height="43%">
+            <p class="desc">Personalized keychain with your own picture and favorite song</p>
+            <p class="price">₱30</p>
+            <button onclick="addToCart('Customize Keychain', 30)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <h3>Flower Crochet</h3>
+            <img src="flower.jpg"; height="30%">
+            <p class="desc">Handmade crochet flower</p>
+            <p class="price">₱20</p>
+            <button onclick="addToCart('Flower Crochet', 20)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <h3>Meme Keychain</h3>
+            <img src="meme k.jpg"; height="40%">
+            <p class="desc">Funny meme-style keychain</p>
+            <p class="price">₱15</p>
+            <button onclick="addToCart('Meme Keychain', 15)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <h3>Balloon Headband</h3>
+            <img src="headb.webp"; height="40%">
+            <p class="desc">Colorful party headband</p>
+            <p class="price">₱13</p>
+            <button onclick="addToCart('Balloon Headband', 13)">Add to Cart</button>
+        </div>
+
+    </section>
+
+    <aside class="cart">
+        <h2>🛒 Cart</h2>
+        <ul id="cartItems"></ul>
+        <h3>Total: ₱<span id="total">0</span></h3>
+        <button onclick="checkout()">Checkout</button>
+    </aside>
+</main>
+
+<script src="business.js"></script>
+</body>
+</html>
